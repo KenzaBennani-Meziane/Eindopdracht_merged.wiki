@@ -155,7 +155,6 @@ Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus!
 
 ## Furkan
 - api fetch (oefeningen in de les)
-- List zoeken (oefeningen in de les)
 - List sorteren (oefeningen in de les) 
 - Styling pagina's (hoofdpagina, bouwpagina en overzichtspagina)
 - Opzet styling zoals basis opzet van knoppen, achtergronden, property's etc
@@ -172,10 +171,24 @@ Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus!
 
 
 ## Kenza
-Gevraagd om een lijstje maar niets naar mij gestuurd.
+- Concept bedenken en uitwerken met Figma
+- HTML, CSS detailpagina 
+- HTML, CSS liked pagina
+- HTML, CSS account pagina
+- JavaScript & List.js op resultaten pagina
+- Detailpagina dynamisch maken
+- List zoeken (oefeningen in de les)
+- Zoekfunctie met List.js toegepast
+- Bugs design fixen (account & resultaten)
+- Micro interactie like
+- Laad overgang met JavaScript
+- Interviews & testing
+- Feedback geven
+- Helpen backend
+
 
 ## Yani
-Gevraagd om een lijstje maar niets naar mij gestuurd.
+.
 
 </details>
 
