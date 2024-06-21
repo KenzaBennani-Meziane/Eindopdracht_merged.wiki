@@ -89,6 +89,6 @@ Ik heb ook de hartjes voor het opslaan van favorieten toegevoegd en dat ze nu ee
 
 <img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/14af6560-b6ef-46b4-bf05-5653c5abcb15">
 
-Ik wou ook graag gebruik maken van Leaflet maar helaas ondanks dat de website wel herkende dat hij erop zat, leek het alsof er een bug zat die  het niet vertoonde.
+Ik wou ook graag gebruik maken van Leaflet maar helaas ondanks dat de website wel herkende dat hij erop zat, leek het alsof er een bug zat die  het niet vertoonde. Ik kon het alleen zien tijdens het console loggen en heb gemerkt dat velen dit probleem ook ervaren, helaas zonder succes..
 
 
