@@ -22,7 +22,7 @@ Ook had ik de pagina voor favorieten gemaakt in de frontend wat uiteindelijk nod
 ### 1e Variant
 <img width="334" alt="Screenshot 2024-04-08 at 00 08 42" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/2355832e-1d30-470c-9ef2-459b21a9c446">
 
-### Herkansings evaluatie
+# Herkansings evaluatie
 Ik heb de mondeling als evaluatie moment genomen en de feedback die daaruit is gekomen toegepast op het uiteindelijke werk. Zo is eruit gekomen dat ik gebruik moest maken van JavaScript en een library. Daarnaast kwam ook uit het gesprek de feedback om mijn documentatie aan te vullen, zo miste het testen en heb ik daarom opnieuw 3 mensen laten testen waarvan ik 2 heb geinterviewd. 
 
 Om te laten zien dat ik dit beheers heb ik list.js uitgebreid en zoekfunctie toegevoegd. Vervolgens heb ik gebruik gemaakt van JavaScript voor het toevoegen van micro-interacties. Ik heb deze technieken toegepast, omdat ik vind dat het filter systeem een goede manier was om het gebruik van libraries wat beter te begrijpen, maar ook voor de gebruiker
@@ -31,7 +31,7 @@ Deze punten, vooral de micro-interacties, kwamen bij het testen naar buiten. Mij
 
 Voordat ik was begonnen heb ik vooral veel mensen om meningen gevraagd en geinterviewd.
 
-### Interview en testen 
+# Interview en testen 
 Voor het project heb ik mensen om meningen gevraagd en erbij betrokken, ik moet toegeven dat ik best enthousiast was in het voorbereiden. Ik heb zelfs mijn stagebegeleider, mede studenten en vrienden laten testen.
 
 De meeste die geen verstand hadden hadden vaak niks op aan te merken naast wat ontwerpkeuzes.
@@ -39,18 +39,18 @@ De meeste die geen verstand hadden hadden vaak niks op aan te merken naast wat o
 De mensen die wat meer ervaring hadden waaronder mijn stagebegeleider en vriend die ik heb kunnen interviewen.
 Mijn tweede stagebegeleider, Massih, werkt in een social media marketing bedrijf. Mijn vriend, Jankhiek, heeft een opleiding BIM gevolgd op het HvA en is momenteel werkzaam als rijles instructeur.
 
-# 1 - Heb je een idee van wat het concept van de website is?
+#### 1 - Heb je een idee van wat het concept van de website is?
 M: Ik dacht in het begin eerst dat het een soort spel was, maar ik begrijp wat nu de bedoeling is. Het is voor mensen die een auto oejen.
 J: Het is voor mensen die auto's zoeken, hier kun je aangeven wat je zoekt en dan uit de opties kiezen.
 
-# 2 - Hoe ervaarde je het gebruik van de website?
+### 2 - Hoe ervaarde je het gebruik van de website?
 Beide vonden het prima en opzich wel duidelijk, af en toe een beetje verwardend wat de bedoeling was.
 
-# 3 - Wat vond je van het instellen van je voorkeuren voor de auto?
+### 3 - Wat vond je van het instellen van je voorkeuren voor de auto?
 M: Ik vond het leuk gedaan hoe je opties kon kiezen en je het bovenaan zag staan. 
 J: Ik vind het een leuke toevoeging, misschien een idee om de opties verder uit te breiden, meer modellen en kleuren. Ik mis helaas de mooie zwarte auto's.
 
-# 4 Wat vond je van de filtermogelijkheden?
+### 4 Wat vond je van de filtermogelijkheden?
 M: Het kiezen van je auto en het sorteren zijn fijne opties, maar misschien voor de mensen die al weten wat zij zoeken een manier hebben dat zij dit kunnen opzoeken? 
 J: Leuk dat je op basis van je voorkeuren resultaten krijgt. 
 
