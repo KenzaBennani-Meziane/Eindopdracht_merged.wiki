@@ -65,4 +65,7 @@ Vervolgens ben ik bezig geweest met het filtersysteem.
 
 <img width="1440" alt="Screenshot 2024-06-20 at 16 05 03" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/450cd4ac-e639-4c8f-8a0a-6954b6465e30">
 
+Ik heb ook toegevoegd dat hartjes nu een animatie en verandering krijgen.
 <img width="1440" alt="Screenshot 2024-06-21 at 00 14 35" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/63465a3f-8c32-4d9f-81a9-54c5d3b3eb2f">
+
+![ScreenRecording2024-06-21at03 14 51-ezgif com-video-to-gif-converter](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/a80d1602-4c65-49bc-aa36-2f18a2a64b8f)
