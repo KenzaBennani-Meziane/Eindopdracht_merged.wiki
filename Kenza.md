@@ -43,34 +43,45 @@ De mensen die wat meer ervaring hadden waaronder mijn stagebegeleider en vriend 
 Mijn tweede stagebegeleider, Massih, werkt in een social media marketing bedrijf. Mijn vriend, Jankhiek, heeft een opleiding BIM gevolgd op het HvA en is momenteel werkzaam als rijles instructeur.
 
 #### 1 - Heb je een idee van wat het concept van de website is?
-M: Ik dacht in het begin eerst dat het een soort spel was, maar ik begrijp wat nu de bedoeling is. Het is voor mensen die een auto oejen.
-J: Het is voor mensen die auto's zoeken, hier kun je aangeven wat je zoekt en dan uit de opties kiezen.
+**M:** Ik dacht in het begin eerst dat het een soort spel was, maar ik begrijp wat nu de bedoeling is. Het is voor mensen die een auto oejen.
+**J:** Het is voor mensen die auto's zoeken, hier kun je aangeven wat je zoekt en dan uit de opties kiezen.
 
 ### 2 - Hoe ervaarde je het gebruik van de website?
 Beide vonden het prima en opzich wel duidelijk, af en toe een beetje verwardend wat de bedoeling was.
 
 ### 3 - Wat vond je van het instellen van je voorkeuren voor de auto?
-M: Ik vond het leuk gedaan hoe je opties kon kiezen en je het bovenaan zag staan. 
-J: Ik vind het een leuke toevoeging, misschien een idee om de opties verder uit te breiden, meer modellen en kleuren. Ik mis helaas de mooie zwarte auto's.
+**M:** Ik vond het leuk gedaan hoe je opties kon kiezen en je het bovenaan zag staan. 
 
-### 4 Wat vond je van de filtermogelijkheden?
-M: Het kiezen van je auto en het sorteren zijn fijne opties, maar misschien voor de mensen die al weten wat zij zoeken een manier hebben dat zij dit kunnen opzoeken? 
-J: Leuk dat je op basis van je voorkeuren resultaten krijgt. 
+**J:** Ik vind het een leuke toevoeging, misschien een idee om de opties verder uit te breiden, meer modellen en kleuren. Ik mis helaas de mooie zwarte auto's.
 
+### 4 - Wat vond je van de filtermogelijkheden?
+**M:** Het kiezen van je auto en het sorteren zijn fijne opties, maar misschien voor de mensen die al weten wat zij zoeken een manier hebben dat zij dit kunnen opzoeken? 
 
-### Proces
-Het eerste waar ik aan begon is het toevoegen van een input veld en de afbeelding fixen die het niet wou doen.
+**J:** Leuk dat je op basis van je voorkeuren resultaten krijgt. 
+
+### 5 - Zijn er dingen die je nog zou willen verbeteren aan de applicatie?
+M: Ik snap niet zo goed waarom er een account nodig is om gebruik te maken van de app, maar voor de rest is het goed, misschien iets met animaties doen.
+
+**J:** Niet echt, je kunt altijd iets extra toevoegen qua functies zoals favorieten opslaan.
+
+# Proces
+
 ![image](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/25921c51-46ce-4180-a059-ee932e7bf843)
+Het eerste waar ik aan begon is het toevoegen van een input veld en de afbeelding fixen die het niet wou doen.
 
-Vervolgens ben ik bezig geweest met het filtersysteem.
+
+
 <img width="904" alt="Screenshot 2024-06-18 at 16 53 45" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/64d04059-623e-42a4-ad1c-b61d169ff261">
+Vervolgens ben ik bezig geweest met het filtersysteem.
 
 <img width="1200" alt="Screenshot 2024-06-20 at 16 05 03" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/450cd4ac-e639-4c8f-8a0a-6954b6465e30">
 
-Ik heb ook toegevoegd dat hartjes nu een animatie en verandering krijgen.
+Ik heb ook de hartjes voor het opslaan van favorieten toegevoegd en dat ze nu een animatie krijgen en veranderen van kleur als je erop drukt.
 <img width="1440" alt="Screenshot 2024-06-21 at 00 14 35" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/63465a3f-8c32-4d9f-81a9-54c5d3b3eb2f">
 
 ![ScreenRecording2024-06-21at03 14 51-ezgif com-video-to-gif-converter](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/a80d1602-4c65-49bc-aa36-2f18a2a64b8f)
 
 ![ScreenRecording2024-06-21at03 21 29-ezgif com-cut](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/1224bfc8-b409-4912-ab09-59cecf577175)
+
+
 
