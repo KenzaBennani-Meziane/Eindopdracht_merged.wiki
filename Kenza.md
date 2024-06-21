@@ -39,17 +39,24 @@ De meeste die geen verstand hadden hadden vaak niks op aan te merken naast wat o
 De mensen die wat meer ervaring hadden waaronder mijn stagebegeleider en vriend die ik heb kunnen interviewen.
 Mijn tweede stagebegeleider, Massih, werkt in een social media marketing bedrijf. Mijn vriend, Jankhiek, heeft een opleiding BIM gevolgd op het HvA en is momenteel werkzaam als rijles instructeur.
 
-#1 - Heb je een idee van wat het concept van de website is?
+# 1 - Heb je een idee van wat het concept van de website is?
 M: Ik dacht in het begin eerst dat het een soort spel was, maar ik begrijp wat nu de bedoeling is. Het is voor mensen die een auto oejen.
 J: Het is voor mensen die auto's zoeken, hier kun je aangeven wat je zoekt en dan uit de opties kiezen.
 
-#2 - Hoe ervaarde je het gebruik van de website?
+# 2 - Hoe ervaarde je het gebruik van de website?
 Beide vonden het prima en opzich wel duidelijk, af en toe een beetje verwardend wat de bedoeling was.
 
+# 3 - Wat vond je van het instellen van je voorkeuren voor de auto?
+M: Ik vond het leuk gedaan hoe je opties kon kiezen en je het bovenaan zag staan. 
+J: Ik vind het een leuke toevoeging, misschien een idee om de opties verder uit te breiden, meer modellen en kleuren. Ik mis helaas de mooie zwarte auto's.
+
+# 4 Wat vond je van de filtermogelijkheden?
+M: Het kiezen van je auto en het sorteren zijn fijne opties, maar misschien voor de mensen die al weten wat zij zoeken een manier hebben dat zij dit kunnen opzoeken? 
+J: Leuk dat je op basis van je voorkeuren resultaten krijgt. 
 
 
-###Proces
-
+### Proces
+Het eerste waar ik aan begon is het toevoegen van een input veld en de afbeelding fixen die het niet wou doen.
 ![image](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/25921c51-46ce-4180-a059-ee932e7bf843)
 
 
