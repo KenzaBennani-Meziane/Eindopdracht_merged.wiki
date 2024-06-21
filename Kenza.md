@@ -4,24 +4,24 @@ De eerste paar weken was het vooral zelfstandig werken en huiswerk maken. Was zi
 
 ## Week 4 (Vrijdag 1 Maart) - Prototype in Figma
 Voor het prototype zijn Yani, Furkan en ik bezig geweest in Figma en het uitwerken van de designs. Ik ben bezig geweest met het inlogscherm en met het profiel.
-![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/915541d0-0a79-4b63-adfb-617e436a8676)
+<img height="500px" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/915541d0-0a79-4b63-adfb-617e436a8676">
 
 ## Week 5 - Protoype uitwerken
 Voor het prototype hadden we het verder uitgewerkt, zodat het niet meer op een Lo-Fi prototype lijkt. Er is wat meer detail te vinden, rekening gehouden met het laten opvallen van de CTA knoppen en de indeling zodat het niet te druk of saai oogt. De detailpagina is wat verder uitgewerkt.
-![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/120ba7fa-5991-4ae1-b5f8-48718ccbe940)
+<img height="500px" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/120ba7fa-5991-4ae1-b5f8-48718ccbe940">
 
 ##Schermen
 Voor het laatste gedeelte heb ik de detailpagina nagebouwd met HTML en CSS die vervolgens door de backend wordt omgezet om te werken op ejs.
 
 ### Ons design in Figma
-<img width="291" alt="Screenshot 2024-03-07 at 10 18 01" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/ab049e59-00e3-48d6-96da-24f742420952">
+<img height="500px" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/ab049e59-00e3-48d6-96da-24f742420952">
 
 ### Uiteindelijke resultaat
-<img width="335" alt="Screenshot 2024-04-08 at 00 07 30" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/a134a1e5-04b4-41ba-9d78-368b0eb47425">
+<img height="500px" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/a134a1e5-04b4-41ba-9d78-368b0eb47425">
 
 Ook had ik de pagina voor favorieten gemaakt in de frontend wat uiteindelijk nodig was om dit te combineren met backend.
 ### 1e Variant
-<img width="334" alt="Screenshot 2024-04-08 at 00 08 42" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/2355832e-1d30-470c-9ef2-459b21a9c446">
+<img height="500px" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/2355832e-1d30-470c-9ef2-459b21a9c446">
 
 ![Screenshot 2024-06-21 at 03 19 30](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/fbe1acf9-62b1-430c-b7a6-d8a1367c9225)
 
@@ -66,26 +66,28 @@ M: Ik snap niet zo goed waarom er een account nodig is om gebruik te maken van d
 
 # Proces
 
-![image](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/25921c51-46ce-4180-a059-ee932e7bf843)
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/25921c51-46ce-4180-a059-ee932e7bf843">
+
 Het eerste waar ik aan begon is het toevoegen van een input veld en de afbeelding fixen die het niet wou doen.
 
 
 
-![img](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/64d04059-623e-42a4-ad1c-b61d169ff261)
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/64d04059-623e-42a4-ad1c-b61d169ff261">
+<br>
 Vervolgens ben ik bezig geweest met het filtersysteem.
 
 
-![img](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/450cd4ac-e639-4c8f-8a0a-6954b6465e30)
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/450cd4ac-e639-4c8f-8a0a-6954b6465e30">
 
 Ik heb ook de hartjes voor het opslaan van favorieten toegevoegd en dat ze nu een animatie krijgen en veranderen van kleur als je erop drukt.
-![img](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/63465a3f-8c32-4d9f-81a9-54c5d3b3eb2f)
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/63465a3f-8c32-4d9f-81a9-54c5d3b3eb2f">
 
-![ScreenRecording2024-06-21at03 14 51-ezgif com-video-to-gif-converter](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/a80d1602-4c65-49bc-aa36-2f18a2a64b8f)
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/a80d1602-4c65-49bc-aa36-2f18a2a64b8f">
 
-![ScreenRecording2024-06-21at03 21 29-ezgif com-cut](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/1224bfc8-b409-4912-ab09-59cecf577175)
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/1224bfc8-b409-4912-ab09-59cecf577175">
 
 
-![img](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/14af6560-b6ef-46b4-bf05-5653c5abcb15)
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/14af6560-b6ef-46b4-bf05-5653c5abcb15">
 
 Ik wou ook graag gebruik maken van Leaflet maar helaas ondanks dat de website wel herkende dat hij erop zat, leek het alsof er een bug zat die  het niet vertoonde.
 
