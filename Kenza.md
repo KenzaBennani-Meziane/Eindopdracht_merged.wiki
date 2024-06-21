@@ -23,6 +23,8 @@ Ook had ik de pagina voor favorieten gemaakt in de frontend wat uiteindelijk nod
 ### 1e Variant
 <img width="334" alt="Screenshot 2024-04-08 at 00 08 42" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/54799171/2355832e-1d30-470c-9ef2-459b21a9c446">
 
+![Screenshot 2024-06-21 at 03 19 30](https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/fbe1acf9-62b1-430c-b7a6-d8a1367c9225)
+
 # Herkansings evaluatie
 Ik heb de mondeling als evaluatie moment genomen en de feedback die daaruit is gekomen toegepast op het uiteindelijke werk. Zo is eruit gekomen dat ik gebruik moest maken van JavaScript en een library. Daarnaast kwam ook uit het gesprek de feedback om mijn documentatie aan te vullen, zo miste het testen en heb ik daarom opnieuw 3 mensen laten testen waarvan ik 2 heb geinterviewd. 
 
