@@ -68,9 +68,13 @@ M: Ik snap niet zo goed waarom er een account nodig is om gebruik te maken van d
 
 <img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/25921c51-46ce-4180-a059-ee932e7bf843">
 
-Het eerste waar ik aan begon is het toevoegen van een input veld en de afbeelding fixen die het niet wou doen.
+Het eerste waar ik aan begon is het toevoegen van een input veld en de afbeelding fixen die het niet wou doen. Het toevoegen van zoekfunctie met gebruik van list.js ging soepel met gebruik van documentatie. Het filteren ging wat lastig omdat het dan de voorgaande filters verwijdert van de auto kleur, velgen en model. Ik ben erachter gekomen dat alleen brandstof gefilterd kon worden door gebruik van de parameters in de url, maar ondanks het vragen van 3 leerlingen die er verstand vanaf hebben, ben ik er niet mee vooruit gekomen. Het filteren kan door "&brandstof=" toe te voegen aan de url, maar dat is helaas niet dynamisch genoeg.
+<br>
 
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/649afd0f-db54-431f-9866-fd4ffc9ef396">
 
+<img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/d1572c55-8ac7-4f31-9968-d4485325044e">
+Ik ben wel tevreden met de zoek functie en blij dat dat wel beter verliep. 
 
 <img height="500px" src="https://github.com/KenzaBennani-Meziane/Eindopdracht_merged/assets/54799171/64d04059-623e-42a4-ad1c-b61d169ff261">
 <br>
